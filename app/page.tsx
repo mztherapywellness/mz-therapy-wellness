@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const wa = "60133599766";
+const wa = "60147229766";
 const waLink = (text: string) =>
   `https://wa.me/${wa}?text=${encodeURIComponent(text)}`;
 
